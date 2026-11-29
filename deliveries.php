@@ -72,7 +72,7 @@ if (isset($_GET['deleted'])) {
 
     <label for="litres">Litres</label>
     <input type="number" id="litres" name="litres"
-           step="0.01" required>
+           step="0.01" min="0.01" max="60" required>
 
     <p id="litres-message" class="message"
        aria-live="polite"></p>
